@@ -10,5 +10,3 @@ Verwende die Sigmoid-Funktion als Aktivierungsfunktion für die Neuronen in der 
 
 Erkläre, weshalb die Anzahl der Neuronen so gewählt wurde und nenne Beispiele, wofür diese stehen könnten - im Kontext der Zielnutzung.
 
-[Vorbereitungen velpTech](:/ae226679918e4e3b9fe8fa2c38d5dcd1)
-
